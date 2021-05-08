@@ -1,6 +1,7 @@
 # Chunk Header
 All chunks have this header, and it is always 16 bytes.
 
+## Layout
 | Start | Size | Type | Name |
 | ---:  | ---: | :--- | :---  |
 | 0     | 4    | string | Chunk Format | 
