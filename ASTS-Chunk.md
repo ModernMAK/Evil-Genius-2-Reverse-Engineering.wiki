@@ -44,13 +44,13 @@ This is a UTF-8 Encoded, Null-Terminated string, which is padded to be a multipl
 EG. "Test" would be written as "Test\0x00", and then padded to "Test\0x00\0x00\0x00\0x00"
 
 ### Unknown Flag
-This is a one byte flag, with an unknown meaning. It may represent a 'Sparse Clip' when the header's sparse clip isn't set. This is purely conjecture.
+This is a one byte flag, with an unknown meaning. It may represent a 'sparse clip flag' when the header's sparse flag isn't set. No file uses this instead of the header's sparse flag. The value is only 0x00 or 0x01 which makes it look like a boolean field.
 
 ### Clip Size
 The size of the data in bytes.
 
 ### Unknown Word
-4 bytes with an unknown purpose. May be a checksum.
+4 bytes with an unknown purpose. May be a checksum, or a unique ID.
 
 Checksums tested: Crc32, Adler-32, Sum24, Sum32
 
