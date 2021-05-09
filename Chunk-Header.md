@@ -1,5 +1,5 @@
 # Chunk Header
-All chunks have this header (except for the EOF chunk), and it is always 16 bytes.
+All chunks have this header (except for the [[EOF-Chunk|End Of File Chunk]]), and it is always 16 bytes.
 
 ## Layout
 | Start | Size | Type | Name |
