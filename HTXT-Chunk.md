@@ -72,3 +72,10 @@ This text has some proprietary Unicode characters, which allow the text to be co
 These are found in the HText Key's section.
 
 They are unique names or virtual paths to the strings.
+
+
+## HTPR
+This chunk seams to be tightly related to HTPR chunks; leaving this here until I add HTPR
+HTPR ~ HText Pointer
+Chunk with one UTF-8 Null Terminated, Padded string and nothing else
+  These strings should be one of the keys to the other files
